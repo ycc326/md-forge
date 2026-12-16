@@ -1,0 +1,23 @@
+{
+  "name": "md-forge",
+  "version": "1.0.0",
+  "description": "A dependency-free Markdown documentation site generator for Node.js.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "md-forge": "src/cli.js"
+  },
+  "exports": "./src/index.js",
+  "files": ["src", "assets", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "node src/cli.js build docs -o site",
+    "dev": "node src/cli.js serve docs -o site --port 4174",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check src/cli.js && node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["markdown", "static-site-generator", "documentation"],
+  "license": "MIT"
+}

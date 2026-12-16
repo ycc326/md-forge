@@ -1,0 +1,8 @@
+node_modules/
+site/
+preview/
+release-check/
+public/
+dist/
+.DS_Store
+coverage/
